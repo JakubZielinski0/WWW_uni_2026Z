@@ -48,9 +48,9 @@ motywBtn.addEventListener("click", () => {
     motywBtn.textContent = ciemny ? "Jasny motyw" : "Ciemny motyw"
 })
 
-const formularz = document.getElementById("formularz")
+function loadFormularz() {
+    const formularz = document.getElementById("formularz")
 
-if (formularz) {
     formularz.addEventListener("submit", (event) => {
         const dataOd = new Date(document.getElementById("data-od").value)
         const dataDo = new Date(document.getElementById("data-do").value)

@@ -1,0 +1,44 @@
+[
+    {
+        "Państwo": "ZSRR",
+        "Rok": 1957,
+        "Pierwszy satelita": "Sputnik 1",
+        "Rakieta": "R-7"
+    },
+    {
+        "Państwo": "USA",
+        "Rok": 1958,
+        "Pierwszy satelita": "Explorer 1",
+        "Rakieta": "Juno I"
+    },
+    {
+        "Państwo": "Francja",
+        "Rok": 1965,
+        "Pierwszy satelita": "Astérix",
+        "Rakieta": "Diamant-A"
+    },
+    {
+        "Państwo": "Japonia",
+        "Rok": 1970,
+        "Pierwszy satelita": "Ōsumi",
+        "Rakieta": "Lambda-4S"
+    },
+    {
+        "Państwo": "Chiny",
+        "Rok": 1970,
+        "Pierwszy satelita": "Dong Fang Hong 1",
+        "Rakieta": "Chang Zheng 1"
+    },
+    {
+        "Państwo": "Wielka Brytania",
+        "Rok": 1971,
+        "Pierwszy satelita": "Prospero",
+        "Rakieta": "Black Arrow"
+    },
+    {
+        "Państwo": "Indie",
+        "Rok": 1980,
+        "Pierwszy satelita": "Rohini",
+        "Rakieta": "SLV-3"
+    }
+]

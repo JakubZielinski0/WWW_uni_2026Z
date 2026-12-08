@@ -31,10 +31,6 @@ a:hover {
     text-decoration: underline;
 }
 
-#selected {
-    text-decoration: underline;
-}
-
 header {
     margin-top: 10px;
     margin-bottom: 10px;
@@ -125,21 +121,6 @@ footer {
   margin: 10px;
 }
 
-.o-stronie {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 1.5rem;
-}
-
-.o-stronie > p {
-    flex: 1 1 20rem;
-}
-
-aside.reklama {
-    flex: 1 1 14rem;
-}
-
 aside.reklama img {
     display: block;
     width: 100%;
@@ -202,4 +183,173 @@ form label {
 
 #formularz p {
     margin: 0;
+}
+
+/* --- P2: dostosowanie stylów Bootstrapa do wyglądu P1 ---
+   Własny arkusz podpięty w <head> PO bootstrap.min.css; tam, gdzie styl Bootstrapa
+   trzeba przeforsować, użyto flag !important (wzór z lab5, Przykład 2). --- */
+
+/* 1. Reboot Bootstrapa nadpisuje domyślne style przeglądarki (h1-h3, figure, p,
+      line-height), na których opierał się wygląd P1 - przywrócenie wartości P1 */
+
+body {
+    line-height: normal !important;
+}
+
+p {
+    margin-top: 1em !important;
+}
+
+figure {
+    margin: 1em 40px !important;
+}
+
+h1 {
+    font-size: 2em !important;
+    margin: 0.67em 0 !important;
+}
+
+h2 {
+    font-size: 1.5em !important;
+    margin: 0.83em 0 !important;
+}
+
+h3 {
+    font-size: 1.17em !important;
+    margin: 1em 0 !important;
+}
+
+small {
+    font-size: smaller !important;
+}
+
+/* 2. Siatka Bootstrapa: guttery (ujemne marginesy + paddingi kolumn) wyzerowane,
+      odstępy jak gap w P1 */
+
+.row {
+    --bs-gutter-x: 0 !important;
+    --bs-gutter-y: 0 !important;
+    margin: 0 !important;
+    gap: 1.5rem;
+}
+
+/* 3. Komponenty Bootstrapa (Navbar, Card, tabela) w kolorach i proporcjach P1 */
+
+.navbar {
+    padding: 0 !important;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    font-size: inherit !important;
+    padding: 0 !important;
+    margin-right: 0 !important;
+    white-space: normal !important;
+    color: var(--tekst) !important;
+}
+
+.navbar-brand:hover {
+    color: var(--tekst) !important;
+}
+
+.nav-link,
+.nav-link:hover {
+    color: var(--tekst) !important;
+}
+
+.navbar-nav .nav-link {
+    display: inline !important;
+    padding: 0 !important;
+}
+
+.nav-link.active {
+    color: var(--tekst) !important;
+    text-decoration: underline !important;
+}
+
+.card {
+    background: var(--tlo) !important;
+    border: none !important;
+    border-radius: 0 !important;
+}
+
+.card-img-top {
+    border-radius: 0 !important;
+}
+
+.galeria .card-body {
+    padding: 0 !important;
+}
+
+.table {
+    --bs-table-bg: transparent !important;
+    --bs-table-color: var(--tekst) !important;
+    --bs-table-border-color: var(--linia) !important;
+    margin-bottom: 0 !important;
+}
+
+.table > :not(caption) > * > * {
+    border: 1px solid var(--linia) !important;
+    padding: 0.5rem !important;
+    text-align: left !important;
+}
+
+.table caption {
+    caption-side: top !important;
+    padding-top: 0 !important;
+    color: var(--tekst) !important;
+}
+
+/* 4. Formularz i przyciski: Reboot usuwa ramkę fieldset i zmienia czcionki kontrolek
+      (font: inherit z Bootstrapa) - przywrócenie domyślnego wyglądu przeglądarki z P1 */
+
+fieldset {
+    border: 2px groove !important;
+    margin: 0 2px !important;
+    padding: 0.35em 0.75em 0.625em !important;
+}
+
+legend {
+    float: none !important;
+    width: fit-content !important;
+    padding: 0 2px !important;
+    margin-bottom: 0 !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+}
+
+button,
+input,
+select {
+    font-family: "Segoe UI", system-ui, sans-serif !important;
+    font-size: 13.333px !important;
+    line-height: normal !important;
+}
+
+textarea {
+    font-family: monospace !important;
+    font-size: 13.333px !important;
+    line-height: normal !important;
+}
+
+/* 5. Nowy element P2: blok ciekawostki (AJAX + efekt zwijania) */
+
+.ciekawostka {
+    text-align: center;
+    margin: 10px;
+    padding: 0.5rem;
+    border: 1px solid var(--linia);
+}
+
+#ciekawostka {
+    display: none;
+    margin: 0.5rem 0 0;
+}
+
+#ciekawostka p {
+    margin: 0;
+    color: var(--przygaszony);
 }
