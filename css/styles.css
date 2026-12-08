@@ -353,3 +353,9 @@ textarea {
     margin: 0;
     color: var(--przygaszony);
 }
+
+/* ręczna poprawka po llm */
+
+nav {
+    width: 100%;
+}
