@@ -230,7 +230,7 @@ small {
     --bs-gutter-x: 0 !important;
     --bs-gutter-y: 0 !important;
     margin: 0 !important;
-    gap: 1.5rem;
+
 }
 
 /* 3. Komponenty Bootstrapa (Navbar, Card, tabela) w kolorach i proporcjach P1 */
